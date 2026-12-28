@@ -1,3 +1,8 @@
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blueviolet)]()
+[![Python](https://img.shields.io/badge/Python-3.9%2B-blue)]()
+[![Discord](https://img.shields.io/badge/Discord-Join%20Server-7289DA)](https://discord.gg/vCKQ8wfEkW)
+
+
 # 💜 qfjw's Macro Maker V2 (Official Release)
 
 
