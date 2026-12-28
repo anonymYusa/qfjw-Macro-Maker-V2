@@ -57,11 +57,11 @@ Use `pygame-ce`, not `pygame`.
 
 2. Choose language and controller
 
-3. Click **Fortnite preset**, set the edit key to your in-game keyboard edit key
+3. Chose **your preferred preset**, set the edit key to your in-game keyboard edit key
 
 4. Turn the macro on (button or F8)
 
-5. In-game: "Confirm edit on release" = ON
+5. In-game: "Confirm edit on release" = ON and Bind Keyboard (Tutorial in Discord Server)
 
 
 
