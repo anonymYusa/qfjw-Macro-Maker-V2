@@ -80,9 +80,9 @@ No internet connection, no account, no data collection. Settings stay on your PC
 
 - **File:** `qfjw_Macro_Maker_V2.exe`
 
-- **SHA-256:** `[FÜGE_HIER_DEINEN_HASH_AUS_SCHRITT_3_EIN]`
+- **SHA-256:** `2d6afe5236222138f1712ee18ef86a8591f83624f5a9ac8d9d7cb8db720824c7`
 
-- **VirusTotal Scan:** [Link zu deinem VirusTotal-Scan einfügen]
+- **VirusTotal Scan:** https://www.virustotal.com/gui/file/2d6afe5236222138f1712ee18ef86a8591f83624f5a9ac8d9d7cb8db720824c7
 
 
 
