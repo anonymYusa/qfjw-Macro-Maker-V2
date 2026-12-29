@@ -71,7 +71,9 @@ Use `pygame-ce`, not `pygame`.
 
 - Does the tool's edit key match your in-game *keyboard* edit key?
 
-- Check the log for what the tool receives and sends.
+- Check the log for what the tool receives and @everyone 
+
+**⚠️If you use the macro dont have steam open or any other app that uses your controller like rewasd or ds4windows or else it wont Work⚠️**
 
 
 
