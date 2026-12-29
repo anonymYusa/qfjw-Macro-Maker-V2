@@ -73,7 +73,7 @@ Use `pygame-ce`, not `pygame`.
 
 - Check the log for what the tool receives and @everyone 
 
-**⚠️If you use the macro dont have steam open or any other app that uses your controller like rewasd or ds4windows or else it wont Work⚠️**
+  **⚠️If you use the macro dont have steam open or any other app that uses your controller like rewasd or ds4windows or else it wont Work⚠️**
 
 
 
