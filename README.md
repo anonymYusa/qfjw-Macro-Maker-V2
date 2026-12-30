@@ -75,8 +75,8 @@ Use `pygame-ce`, not `pygame`.
 
   **⚠️If you use the Macro do not have Steam open or any other app that uses your Controller like Rewasd or DS4Windows or else it will not work⚠️**
 
-
-
+  **⚠️FOR XBOX-CONTROLLER USERS⚠️**
+  **THE MACRO WILL NOT WORK FOR YOUR XBOX CONTROLLER IF YOU DONT HAVE REWASD INSTALLED. INSTALL REWASD AND JOIN MY DISCORD SERVER FOR THE RIGHT SETTINGS**
 ## Privacy
 
 No internet connection, no account, no data collection. Settings stay on your PC.
